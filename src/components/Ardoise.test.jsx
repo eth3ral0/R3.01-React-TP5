@@ -1,8 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import Ardoise from './Ardoise.jsx'
-import FiltrePiquant from "./FiltrePiquant.jsx";
-import {burgers} from "../data/burgers.js";
+
 
 describe('Ardoise', () => {
   it('affiche le stand par défaut quand la prop stand est absente', () => {
